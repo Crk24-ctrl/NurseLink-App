@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="16dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/card_bg"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:id="@+id/tvAssessmentTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Assessment"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#111111"/>
+
+        <Button
+            android:id="@+id/btnAssessmentBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:textSize="11sp"/>
+
+    </LinearLayout>
+
+    <!-- Note input -->
+    <EditText
+        android:id="@+id/etAssessmentNote"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:hint="Write assessment note..."
+        android:gravity="top"
+        android:padding="12dp"
+        android:background="@drawable/card_bg"
+        android:layout_marginBottom="8dp"
+        android:inputType="textMultiLine"
+        android:minLines="4"/>
+
+    <Button
+        android:id="@+id/btnSaveAssessment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Note"
+        android:backgroundTint="#185FA5"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Previous notes label -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PREVIOUS NOTES"
+        android:textSize="10sp"
+        android:textColor="#888888"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Notes list -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/llAssessments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="12dp"/>
+
+    </ScrollView>
+
+</LinearLayout>

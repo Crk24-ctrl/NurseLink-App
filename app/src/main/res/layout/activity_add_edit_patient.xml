@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/card_bg"
+            android:padding="12dp"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:id="@+id/tvAddEditTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Add Patient"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#111111"/>
+
+            <Button
+                android:id="@+id/btnAddEditBack"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Back"
+                android:textSize="11sp"/>
+
+        </LinearLayout>
+
+        <!-- Form card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"
+            android:layout_marginBottom="16dp">
+
+            <!-- Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="FULL NAME"
+                android:textSize="10sp"
+                android:textColor="#888888"
+                android:layout_marginBottom="4dp"/>
+
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter patient full name"
+                android:inputType="textPersonName"
+                android:padding="12dp"
+                android:background="@drawable/card_bg"
+                android:layout_marginBottom="16dp"
+                android:textSize="14sp"
+                android:textColor="#111111"/>
+
+            <!-- Age -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AGE"
+                android:textSize="10sp"
+                android:textColor="#888888"
+                android:layout_marginBottom="4dp"/>
+
+            <EditText
+                android:id="@+id/etAge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter age"
+                android:inputType="number"
+                android:padding="12dp"
+                android:background="@drawable/card_bg"
+                android:layout_marginBottom="16dp"
+                android:textSize="14sp"
+                android:textColor="#111111"/>
+
+            <!-- Gender -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GENDER"
+                android:textSize="10sp"
+                android:textColor="#888888"
+                android:layout_marginBottom="4dp"/>
+
+            <EditText
+                android:id="@+id/etGender"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="e.g. Male / Female / Other"
+                android:inputType="text"
+                android:padding="12dp"
+                android:background="@drawable/card_bg"
+                android:layout_marginBottom="16dp"
+                android:textSize="14sp"
+                android:textColor="#111111"/>
+
+            <!-- Room / Bed -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ROOM / BED"
+                android:textSize="10sp"
+                android:textColor="#888888"
+                android:layout_marginBottom="4dp"/>
+
+            <EditText
+                android:id="@+id/etRoomBed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="e.g. Room 204B"
+                android:inputType="text"
+                android:padding="12dp"
+                android:background="@drawable/card_bg"
+                android:layout_marginBottom="16dp"
+                android:textSize="14sp"
+                android:textColor="#111111"/>
+
+            <!-- Condition -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CONDITION / NOTES"
+                android:textSize="10sp"
+                android:textColor="#888888"
+                android:layout_marginBottom="4dp"/>
+
+            <EditText
+                android:id="@+id/etCondition"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="e.g. Post-op recovery, stable vitals"
+                android:inputType="textMultiLine"
+                android:minLines="3"
+                android:gravity="top"
+                android:padding="12dp"
+                android:background="@drawable/card_bg"
+                android:textSize="14sp"
+                android:textColor="#111111"/>
+
+        </LinearLayout>
+
+        <!-- Save button -->
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Patient"
+            android:backgroundTint="#185FA5"
+            android:layout_marginBottom="24dp"/>
+
+    </LinearLayout>
+</ScrollView>

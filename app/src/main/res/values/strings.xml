@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">NurseLink</string>
+
+    <!-- Auth -->
+    <string name="welcome_message">Welcome, %s</string>
+    <string name="last_login_first_time">First login — welcome!</string>
+    <string name="last_login_message">Last login: %s</string>
+    <string name="register">Register</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="create_account">Create Account</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="logout">Logout</string>
+    <string name="click_to_login">Click to Login</string>
+
+    <!-- Home screen -->
+    <string name="assigned_patients">Assigned Patients</string>
+    <string name="default_patient_count">0</string>
+    <string name="default_patients">—</string>
+    <string name="last_login">Last Login</string>
+    <string name="heart_rate_btn">Heart Rate</string>
+    <string name="heart_r">Heart Rate</string>
+    <string name="imu_dat">IMU / Movement</string>
+    <string name="temperature">Temperature</string>
+    <string name="tempera">Temperature</string>
+    <string name="patients_btn">Patients</string>
+    <string name="patient">Patient</string>
+    <string name="last_lo">Last Login</string>
+    <string name="last_login_label">Last Login</string>
+
+    <!-- Patient list -->
+    <string name="add_patient_btn">+ Add Patient</string>
+    <string name="search_patients">Search patients…</string>
+    <string name="no_patients">No patients found</string>
+    <string name="back">Back</string>
+    <string name="patients_title">My Patients</string>
+
+    <!-- Patient management -->
+    <string name="add_patient">Add Patient</string>
+    <string name="edit_patient">Edit Patient</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="delete_patient">Delete Patient</string>
+    <string name="delete_patient_confirm_message">Are you sure you want to delete %s?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Add/Edit patient form -->
+    <string name="patient_name">Patient Name</string>
+    <string name="patient_age">Age</string>
+    <string name="patient_gender">Gender</string>
+    <string name="patient_room">Room / Bed</string>
+    <string name="patient_condition">Condition</string>
+    <string name="patient_name_hint">Enter patient name</string>
+    <string name="patient_age_hint">Enter age</string>
+    <string name="patient_gender_hint">e.g. Male / Female</string>
+    <string name="patient_room_hint">e.g. Room 204</string>
+    <string name="patient_condition_hint">e.g. Stable</string>
+    <string name="click_to_login_now">Already have an account? Login</string>
+    <string name="assigned_patients_label">Assigned Patients</string>
+    <string name="heart_rate_data">Heart Rate Monitor</string>
+    <string name="imu_data">Movement / IMU</string>
+    <string name="last_login_placeholder">Checking last login…</string>
+    <string name="my_patients">My Patients</string>
+    <string name="no_patients_found">No patients found</string>
+    <string name="patient_room_bed">Room / Bed</string>
+    <string name="patients">Patients</string>
+    <string name="search_patients_hint">Search patients…</string>
+    <string name="temperature_data">Temperature Monitor</string>
+</resources>
